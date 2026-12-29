@@ -8,3 +8,4 @@ Each folder belongs to one Reel. Open its README first: it tells you where to st
 |---|---|
 | A 3D car made of code | [garage](garage/) |
 | A Belgian train station in 1939 | [train](train/) |
+| AI that judges its own work | [judge](judge/) |
