@@ -1,6 +1,6 @@
 # AI prompts from my Reels
 
-The prompts and workflows behind the projects I build with AI and share on Instagram: [@ai_tech_now](https://www.instagram.com/philipdenys.ai).
+The prompts and workflows behind the projects I build with AI and share on Instagram: [@philipdenys.ai](https://www.instagram.com/philipdenys.ai).
 
 Each folder belongs to one Reel. Open its README first: it tells you where to start.
 
