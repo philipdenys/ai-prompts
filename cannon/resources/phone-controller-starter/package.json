@@ -1,0 +1,22 @@
+{
+  "name": "phone-controller-starter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "@types/ws": "^8.18.2",
+    "qrcode": "^1.5.4",
+    "selfsigned": "^5.5.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2",
+    "ws": "^8.23.4"
+  }
+}
