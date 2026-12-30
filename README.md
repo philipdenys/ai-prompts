@@ -10,3 +10,4 @@ Each folder belongs to one Reel. Open its README first: it tells you where to st
 | A Belgian train station in 1939 | [train](train/) |
 | AI that judges its own work | [judge](judge/) |
 | An iPhone that fires a cannon in a browser game | [cannon](cannon/) |
+| One AI question that killed my number one feature | [grill](grill/) |
